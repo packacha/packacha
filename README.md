@@ -11,7 +11,7 @@ M.S. Electrical & Computer Engineering, USC (Dec 2026).
 - **[ATPG & fault simulator](https://github.com/packacha/ATPG-and-Fault-Simulator)** — C++ PODEM, D-algorithm, deductive fault simulation (3-person team)
 - **[Custom cell library → 512-bit SRAM](https://github.com/packacha/SRAM-Custom-Cell-Library)** — 1.93 GHz, 2.57 ns read, DRC/LVS clean, Cadence Virtuoso
 
-## Future Project Plans! (I have my own Arty A7 FPGA)
+## Future Project Plans! (I have my own Altera DE2-115 FPGA)
 - **Ethernet MAC and Offload Engine**- let's practice SystemVerilog and UVM as well!
 - **SDRAM Controller**- HBM and DDR here I come!
 -  **RISC-V core CPU**- Open source is free, I like free! Maybe play around with OoO and parallelism??
